@@ -1,0 +1,157 @@
+{
+  "company_information": {
+    "company_overview": {
+      "name": "Pronimen",
+      "established": 2003,
+      "years_of_experience": 22,
+      "tagline": "Quality Products builds A Quality Future for everyone",
+      "website": "https://pronimen.com/",
+      "company_status": "Active (temporary website under development)"
+    },
+    "business_description": {
+      "industry": "Industrial Telecommunications & Infrastructure Manufacturing",
+      "specialization": "Infrastructure products designer and manufacturer",
+      "focus_areas": [
+        "Product Quality",
+        "Product Compliance", 
+        "Production Efficiency"
+      ],
+      "core_products": [
+        "Basic clips",
+        "Enclosures", 
+        "Fasteners",
+        "Cables",
+        "Underground ducting",
+        "Overhead pole/furniture",
+        "General infrastructure products"
+      ]
+    },
+    "mission_and_vision": {
+      "mission": "Align with client needs, enhance both existing and new products, and sustain product longevity",
+      "vision": "Elevate industry standards and support global infrastructure manufacturing and supply",
+      "approach": "Align – Enhance – Sustain",
+      "philosophy": "Improving the Industry one product at a time"
+    },
+    "capabilities": {
+      "innovation_focus": "Industry innovation with new product materials and in-house tech-designs",
+      "manufacturing_approach": "From raw materials to finished products",
+      "quality_standard": "Higher than industry norm production",
+      "compliance": "International compliance and worldwide manufacturing standards",
+      "delivery": "Fast delivery and just-in-time (JIT) operations"
+    },
+    "track_record": {
+      "projects_completed": "200+",
+      "designs_created": "500+", 
+      "products_manufactured": "1000+",
+      "patents_held": "Multiple design patents"
+    },
+    "sectors_served": {
+      "telecoms": {
+        "coverage": "100%",
+        "product_type": "Operator Approved Products"
+      },
+      "connectivity": {
+        "product_type": "Cable & Accessories"
+      },
+      "infrastructure": {
+        "product_type": "Network Approved Products"
+      },
+      "rail": {
+        "coverage": "100%"
+      },
+      "construction": {
+        "coverage": "70%"
+      }
+    },
+    "global_presence": {
+      "regions_served": [
+        "Canada",
+        "Africa", 
+        "China",
+        "United Kingdom",
+        "European Union",
+        "Ireland",
+        "Indonesia",
+        "Malaysia",
+        "Australia",
+        "New Zealand"
+      ]
+    },
+    "manufacturing_capabilities": {
+      "production_type": "State of the art production capabilities",
+      "operations": "Multiple operations serving multiple industries",
+      "delivery_model": "Just-in-time (JIT) synchronized operations",
+      "reputation": "Renowned for designing & delivering inside record times"
+    }
+  },
+  "featured_product": {
+    "product_name": "PR-SDC Fibre Cable Split Duct Tapered Step Down/Up Coupler Repair Kit",
+    "product_code": "PR-SDC",
+    "category": "Cable & Duct Management",
+    "product_type": "Split Duct Coupler Repair Kit",
+    "description": {
+      "main_purpose": "Eliminate cutting and splicing - designed for ease, speed & savings",
+      "unique_features": [
+        "No tape, plastic, or metallic straps required to repair damaged pipe, duct, or cables",
+        "Strengthens existing structure",
+        "Suitable for outdoor, underground, direct bury cable and duct applications"
+      ],
+      "innovation": "Unique hybrid between traditional tongue and groove and snap and seal joint"
+    },
+    "technical_specifications": {
+      "structure": "Tongue & Groove Split",
+      "material": "Virgin PVC – Rigid UL Approved",
+      "wall_thickness": "≈ 4.0 mm ±0.1",
+      "joint_mechanism": "Hybrid tongue and groove plus snap and seal",
+      "flexibility": "Materials designed to 'flex' for compression join that's both secure and divisible"
+    },
+    "standard_options": {
+      "colors": {
+        "standard": ["Grey", "Black"],
+        "custom": "Available upon request"
+      },
+      "diameters": {
+        "standard": ["⌀ 25mm", "⌀ 37mm", "⌀ 50mm", "⌀ 60mm"],
+        "custom": "Available upon request"
+      }
+    },
+    "certifications_and_compliance": {
+      "material_certification": "UL Approved Virgin PVC",
+      "patents": "Yes (registered)",
+      "design_patents": 2,
+      "approvals": 25
+    },
+    "resistance_properties": [
+      "Chemical resistant",
+      "Flame resistant", 
+      "Moisture resistant",
+      "UV resistant"
+    ],
+    "applications": {
+      "environments": [
+        "Outdoor applications",
+        "Underground installations", 
+        "Direct bury cable applications",
+        "Duct applications"
+      ],
+      "industries": [
+        "Telco",
+        "Rail",
+        "Electrical",
+        "Infrastructure Industries"
+      ]
+    },
+    "installation_benefits": {
+      "ease_of_use": "Simple click mechanism that is definite, divisible & reusable",
+      "no_additional_materials": "No tape or straps required for repair",
+      "structural_enhancement": "Strengthens existing structure",
+      "versatility": "Suitable for various cable and duct repair applications"
+    }
+  },
+  "data_sources": {
+    "primary_source": "https://pronimen.com/",
+    "product_page": "https://pronimen.com/pr-sdc-fibre-cable-split-duct-tapered-step-down-up-coupler-repair-kit/",
+    "data_extraction_date": "2025-05-31",
+    "note": "Website currently under development - some product pages showing 'coming soon'"
+  }
+}
