@@ -1,24 +1,99 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pronimen Chat - AI Assistant for Telecommunications</title>
-    <meta name="description" content="Modern AI chat interface for Pronimen - Your telecommunications infrastructure partner since 2003" />
-    
-    <!-- Fonts -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pronimen PO Tracker</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    
-    <!-- Favicon -->
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <img src="pronimen-logo.png" alt="Pronimen" class="logo-image">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="hero-section">
+                <h1 class="hero-title">Purchase Order Tracker</h1>
+                <p class="hero-subtitle">Enter your PO number to track your order status and details</p>
+            </section>
+
+            <!-- Search Section -->
+            <section class="search-section">
+                <div class="search-card">
+                    <div class="search-form">
+                        <label for="po-input" class="search-label">Purchase Order Number</label>
+                        <div class="input-group">
+                            <input 
+                                type="text" 
+                                id="po-input" 
+                                class="search-input" 
+                                placeholder="e.g., PO20258407"
+                                maxlength="20"
+                            >
+                            <button id="search-btn" class="search-button">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 17A8 8 0 1 0 9 1a8 8 0 0 0 0 16ZM19 19l-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Track Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Loading State -->
+            <section id="loading-section" class="loading-section hidden">
+                <div class="loading-card">
+                    <div class="loading-spinner"></div>
+                    <p class="loading-text">Searching for your order...</p>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section id="results-section" class="results-section hidden">
+                <div id="order-card" class="order-card">
+                    <!-- Order details will be populated here -->
+                </div>
+            </section>
+
+            <!-- No Results Section -->
+            <section id="no-results-section" class="no-results-section hidden">
+                <div class="no-results-card">
+                    <div class="no-results-icon">
+                        <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="32" r="30" stroke="#85A1C2" stroke-width="4" stroke-dasharray="8 8"/>
+                            <path d="M32 20v16M32 44h.01" stroke="#85A1C2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="no-results-title">No Order Found</h3>
+                    <p class="no-results-text">We couldn't find any order matching "<span id="searched-po"></span>". Please check your PO number and try again.</p>
+                    <button id="try-again-btn" class="try-again-button">Try Another Search</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">© 2025 Pronimen. Industrial solutions with precision.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
 </html> 

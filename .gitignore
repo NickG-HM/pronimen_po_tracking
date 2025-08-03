@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# System files
+.DS_Store
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+
+# SQL files (keep only if needed for reference)
+create_purchase_orders_table.sql
+
+# Other image formats (keep only the PNG logo)
+*.webp

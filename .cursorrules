@@ -1,0 +1,61 @@
+# .cursorrules — design in the style of pronimen.com (corporate industrial minimalism)
+
+[DesignSystem]
+Colors = "#1C2536, #293447, #3B4B69, #85A1C2, #F6F8FB"  # Dark blue palette + light backgrounds
+AccentColor = "#3884FF"  # Bright brand accent for buttons and links
+Typography = "Inter, Arial, Helvetica, sans-serif"  # Modern large typography
+FontWeights = "400, 600, 700"
+FontSizes = "18px, 22px, 36px"  # Large headings and readable text
+LineHeights = "1.4, 1.6"
+
+BorderRadius = "12px"  # Rounded corners for airiness
+Shadows = "0 4px 16px rgba(28,37,54,0.12)"  # Light industrial shadows
+Spacing = "24px"  # Large padding
+GridGap = "32px"  # Margin between blocks
+Animations = "hover-scale, fade-in"  # Subtle smooth animations
+
+[Components]
+Buttons = """
+Primary: bg-[#3884FF] hover:bg-[#2a68c9] text-white rounded-lg shadow-md px-8 py-3 text-lg font-semibold transition-all
+Secondary: border border-[#3884FF] text-[#3884FF] hover:bg-[#3884FF] hover:text-white rounded-lg px-8 py-3 transition-all
+"""
+Cards = "bg-white rounded-lg shadow-lg p-10 flex flex-col gap-6"
+Inputs = "border border-gray-200 rounded-lg p-3 text-lg focus:border-[#3884FF] transition-shadow"
+Navbar = "bg-white shadow flex items-center justify-between px-12 py-6 rounded-lg"
+Section = "bg-[#F6F8FB] px-0 py-16"  # Background for contrasting sections
+
+Headings = "text-[#1C2536] font-bold tracking-tight"
+Links = "text-[#3884FF] underline hover:opacity-80 transition"
+
+[Layout]
+ContainerWidth = "1200px"
+MaxContentWidth = "900px"
+Columns = "12"  # Grid for structuring
+RowGap = "32px"
+ColumnGap = "32px"
+
+[Rules]
+UseOnlyDefinedStyles = true
+PreferModernDesign = true
+AnimationsEnabled = true
+StrictBlockStructure = true
+EnforceMinimalism = true
+NoExtraneousDecor = true  # Minimum decorative details — only accent elements
+
+[Brand]
+LogoShape = "simple geometric mark"
+Imagery = "avoid stock, only vector or stylized geometric icons"
+IconStyle = "outline, industrial, monochrome"
+
+[Project]
+DefaultStack = "React with Tailwind"
+DesignTokensSource = "corporate, industrial, minimalism, pronimen.com analysis"
+StyleReferences = "pronimen.com, linear.app, pitch.com"
+
+# Comments:
+# This file guides Cursor AI to:
+# - Large, clean sections
+# - Modern strict typography
+# - Dark blue corporate aesthetic palette as in pronimen.com
+# - Minimal decor, maximum structure and contrast
+# - Unified branded accent style for CTAs and highlight information 
